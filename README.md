@@ -34,6 +34,8 @@ Datasets include public ally available shapefiles for New Orleans, and USGS Lida
 
 ### Outputs
 
+[Download Poster Quality New Orleans Elevation Map](https://s3.amazonaws.com/filestogeaux.garyscorner.net/pub/NewOrleansPoster_plasma_r.png)
+
 ![New Orleans 10m Elevation Map](output/NewOrleans10m.jpg)
 
 You can download the raw data produced by ProcessLidar.ipynb and PostProcessLidar.ipynb from my requester pays S3 bucket s3://requesterpays.garyscorner.net/datasets/NewOrleansElevation/
