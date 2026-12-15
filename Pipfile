@@ -19,8 +19,9 @@ ipython = "==9.0.2"
 laspy = {version = "==2.5.4", extras = ["lazrs"]}
 pyarrow = "==19.0.1"
 cartopy = "==0.24.1"
+pip = "*"
 
 [dev-packages]
 
 [requires]
-python_version = "3.11"
+python_version = "3.13"
